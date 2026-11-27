@@ -1,12 +1,13 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Angela Pace
 ===================================================================================================================================
 
-Senior Operations Engineer @ Goodway Group
+Project Manager @ MNTN.
 -----------------
 
-Motivated Engineer bringing a strong work ethic, attention to detail, and a creative problem-solving approach to software development with a unique background as a 3 Michelin-starred Pastry Chef.
+Project Manager with a background in technical operations and engineering, focused on operational excellence, process improvement, and project execution. Experienced in coordinating cross-functional teams, establishing efficient workflows, and driving initiatives from planning through completion.
+
 *   🌍  I'm based in New York City
-*   🖥️  See my portfolio at [Angelapace.tech](https://angelapace.tech/)
+*   🖥️  See my portfolio at https://angelapace.org/
 *   ✉️  You can contact me at [angpace13@gmail.com](mailto:angpace13@gmail.com)
 
 Skills 
